@@ -1,0 +1,47 @@
+{
+  "mode": "DEMO DATA",
+  "summary": {
+    "events_24h": 1284,
+    "active_findings": 12,
+    "systems_observed": 4,
+    "risk_score": 34
+  },
+  "vulnerabilities": [
+    {"severity": "Critical", "count": 2},
+    {"severity": "High", "count": 4},
+    {"severity": "Medium", "count": 3},
+    {"severity": "Low", "count": 3}
+  ],
+  "traffic": {
+    "labels": ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
+    "inbound": [24, 35, 29, 48, 41, 58, 52, 70, 62, 81, 73, 92],
+    "outbound": [18, 23, 21, 31, 28, 38, 34, 45, 42, 51, 48, 60]
+  },
+  "hosts": [
+    {"address": "192.0.2.15", "name": "LAB-EDGE-01", "status": "Observed", "detail": "Example address · documentation range"},
+    {"address": "198.51.100.24", "name": "LAB-APP-02", "status": "Observed", "detail": "Example address · documentation range"},
+    {"address": "203.0.113.8", "name": "LAB-DB-01", "status": "Review", "detail": "Example address · documentation range"},
+    {"address": "192.0.2.44", "name": "LAB-WORKSTATION", "status": "Observed", "detail": "Example address · documentation range"}
+  ],
+  "findings": [
+    {"id": "DEMO-001", "severity": "Critical", "title": "Example: unsupported package version", "asset": "LAB-EDGE-01", "status": "Needs review"},
+    {"id": "DEMO-002", "severity": "Critical", "title": "Example: exposed administrative service", "asset": "LAB-DB-01", "status": "Needs review"},
+    {"id": "DEMO-003", "severity": "High", "title": "Example: missing security update", "asset": "LAB-APP-02", "status": "Open"},
+    {"id": "DEMO-004", "severity": "High", "title": "Example: weak transport setting", "asset": "LAB-WORKSTATION", "status": "Open"},
+    {"id": "DEMO-005", "severity": "Medium", "title": "Example: verbose service banner", "asset": "LAB-EDGE-01", "status": "Open"},
+    {"id": "DEMO-006", "severity": "Low", "title": "Example: review access policy", "asset": "LAB-APP-02", "status": "Accepted"}
+  ],
+  "events": [
+    {"time": "19:42:08", "severity": "High", "source": "LAB-EDGE-01", "event": "Repeated authentication failures", "category": "Identity"},
+    {"time": "19:38:51", "severity": "Medium", "source": "LAB-APP-02", "event": "Unusual outbound volume", "category": "Network"},
+    {"time": "19:31:14", "severity": "Low", "source": "LAB-WORKSTATION", "event": "Policy check completed", "category": "Endpoint"},
+    {"time": "19:25:03", "severity": "Medium", "source": "LAB-DB-01", "event": "Configuration drift detected", "category": "Configuration"},
+    {"time": "19:16:39", "severity": "Info", "source": "LEVI-CONSOLE", "event": "Demo event feed refreshed", "category": "System"},
+    {"time": "19:08:12", "severity": "Low", "source": "LAB-APP-02", "event": "Service inventory updated", "category": "Asset"}
+  ],
+  "reports": [
+    {"date": "TODAY · DEMO", "title": "Daily perimeter review", "detail": "Example summary of observed services and follow-up items.", "status": "Draft"},
+    {"date": "YESTERDAY · DEMO", "title": "Endpoint posture briefing", "detail": "Example overview of patch status and configuration checks.", "status": "Archived"},
+    {"date": "12 DEC · DEMO", "title": "Incident field notes", "detail": "Example event timeline prepared for analyst review.", "status": "Reviewed"}
+  ]
+}
