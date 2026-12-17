@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a16">
+  <meta name="description" content="LEVI local cybersecurity operations dashboard">
+  <title>LEVI // Field Operations</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="boot-screen" id="boot-screen" aria-label="LEVI system initialization">
+    <div class="boot-mark" aria-hidden="true"><svg viewBox="0 0 100 54"><path class="wing-left" d="M46 27C34 14 20 8 3 8c10 8 13 15 14 23 8-8 18-8 29-4ZM45 29C32 22 20 21 8 24c11 4 16 9 20 17 5-7 10-10 17-12ZM45 32C34 30 25 33 18 39c9 0 15 3 20 9 2-7 5-11 9-14Z"/><path class="wing-right" d="M54 27C66 14 80 8 97 8c-10 8-13 15-14 23-8-8-18-8-29-4ZM55 29C68 22 80 21 92 24c-11 4-16 9-20 17-5-7-10-10-17-12ZM55 32C66 30 75 33 82 39c-9 0-15 3-20 9-2-7-5-11-9-14Z"/><path class="wing-core" d="M50 15 56 26 50 40 44 26Z"/><path class="wing-line" d="M50 18v22M46 26l4 3 4-3"/></svg></div>
+    <div class="boot-copy">
+      <div class="eyebrow">SURVEY DIVISION <span>·</span> LOCAL NODE</div>
+      <h1>LEVI<span class="gold">//</span></h1>
+      <p>LIVE EVENT &amp; VULNERABILITY INSPECTOR</p>
+      <div class="boot-track"><span></span></div>
+      <div class="boot-status" id="boot-status">INITIALIZING LOCAL CONSOLE</div>
+      <button id="skip-boot" class="skip-boot" type="button">SKIP INTRO</button>
+    </div>
+    <div class="boot-footer">UNCLASSIFIED <span>•</span> LEARNING ENVIRONMENT</div>
+  </div>
+
+  <div class="app-shell" id="app-shell" aria-hidden="true">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="LEVI System Overview">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 54"><path class="wing-left" d="M46 27C34 14 20 8 3 8c10 8 13 15 14 23 8-8 18-8 29-4ZM45 29C32 22 20 21 8 24c11 4 16 9 20 17 5-7 10-10 17-12ZM45 32C34 30 25 33 18 39c9 0 15 3 20 9 2-7 5-11 9-14Z"/><path class="wing-right" d="M54 27C66 14 80 8 97 8c-10 8-13 15-14 23-8-8-18-8-29-4ZM55 29C68 22 80 21 92 24c-11 4-16 9-20 17-5-7-10-10-17-12ZM55 32C66 30 75 33 82 39c-9 0-15 3-20 9-2-7-5-11-9-14Z"/><path class="wing-core" d="M50 15 56 26 50 40 44 26Z"/><path class="wing-line" d="M50 18v22M46 26l4 3 4-3"/></svg></span>
+        <span class="brand-text"><strong>LEVI</strong><small>SURVEY DIVISION <b>v0.1</b></small></span>
+      </a>
+      <div class="side-label">OPERATIONS</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span><span>System Overview</span><kbd>01</kbd></button>
+        <button class="nav-item" data-view="recon"><span class="nav-icon">⌁</span><span>Network Reconnaissance</span><kbd>02</kbd></button>
+        <button class="nav-item" data-view="scanner"><span class="nav-icon">◈</span><span>Vulnerability Scanner</span><kbd>03</kbd></button>
+        <button class="nav-item" data-view="threats"><span class="nav-icon">◇</span><span>Threat Assessment</span><kbd>04</kbd></button>
+        <button class="nav-item" data-view="events"><span class="nav-icon">≋</span><span>Live Event Monitoring</span><kbd>05</kbd></button>
+        <button class="nav-item" data-view="logs"><span class="nav-icon">▤</span><span>Security Logs</span><kbd>06</kbd></button>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▧</span><span>Field Reports</span><kbd>07</kbd></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="node-card"><span class="tiny-dot"></span><div><strong>LOCAL NODE</strong><small id="sidebar-platform">Connecting…</small></div><span class="node-menu">···</span></div>
+        <div class="sidebar-foot"><span>LEVI / TRAINING BUILD</span><span>© 2025</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>OPERATIONS</span><b>/</b><strong id="breadcrumb-current">SYSTEM OVERVIEW</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><i></i> DEMO DATA</span>
+          <span class="system-pill"><i></i><b>LEVI</b> <span id="header-state">CONNECTING</span></span>
+          <span class="top-divider"></span>
+          <div class="clock"><span class="clock-label">LOCAL TIME</span><strong id="clock">--:--:--</strong></div>
+          <button class="avatar" aria-label="Local operator">OP</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="page-heading">
+          <div><div class="eyebrow"><span class="live-pip"></span> FIELD OPERATIONS <span class="slash">/</span> <span id="heading-date">--</span></div>
+            <h1 id="page-title">System Overview</h1>
+            <p id="page-description">A clear view of local system health and the current security picture.</p>
+          </div>
+          <div class="heading-right"><div class="classification"><span>▰</span> LOCAL / READ ONLY</div><div class="updated">LAST STATUS UPDATE <strong id="last-updated">WAITING</strong></div></div>
+        </section>
+
+        <section class="view active" id="view-overview" aria-label="System Overview">
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-top"><span>EVENTS OBSERVED <small>24 HOURS</small></span><span class="metric-symbol">≋</span></div><div class="metric-value" id="metric-events">—</div><div class="metric-foot"><span class="gold-text">DEMO FEED</span><span>sample activity only</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span>OPEN FINDINGS <small>ALL SEVERITIES</small></span><span class="metric-symbol">◈</span></div><div class="metric-value" id="metric-findings">—</div><div class="metric-foot"><span class="severity-dot high"></span><span id="critical-copy">— critical · demo records</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span>ASSETS OBSERVED <small>EXAMPLE INVENTORY</small></span><span class="metric-symbol">⌘</span></div><div class="metric-value" id="metric-assets">—</div><div class="metric-foot"><span class="status-square"></span><span>documentation-only addresses</span></div></article>
+            <article class="metric-card health-card"><div class="metric-top"><span>LOCAL SYSTEM <small>LIVE STATUS</small></span><span class="metric-symbol">◎</span></div><div class="metric-value health-value"><i class="health-dot"></i><span id="health-state">CHECKING</span></div><div class="metric-foot"><span id="uptime-copy">LEVI uptime —</span><span id="python-copy">Python —</span></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel traffic-panel">
+              <div class="panel-head"><div><div class="section-kicker">NETWORK TELEMETRY <span class="demo-tag">SIMULATED</span></div><h2>Traffic Overview</h2></div><div class="panel-tools"><span class="legend"><i class="legend-in"></i> Inbound</span><span class="legend"><i class="legend-out"></i> Outbound</span><span class="range-chip">LAST 12H <b>⌄</b></span></div></div>
+              <div class="traffic-summary"><strong>Sample traffic profile</strong><span>Values shown are illustrative</span></div>
+              <div class="chart-wrap"><canvas id="traffic-chart" aria-label="Illustrative inbound and outbound network activity chart"></canvas><div class="chart-empty" id="chart-empty">Chart unavailable in this browser.</div></div>
+              <div class="chart-axis"><span>08:00</span><span>11:00</span><span>14:00</span><span>17:00</span><span>19:00</span></div>
+            </article>
+            <article class="panel posture-panel">
+              <div class="panel-head"><div><div class="section-kicker">RISK POSTURE <span class="demo-tag">SAMPLE</span></div><h2>Finding Severity</h2></div><button class="icon-button" data-go="scanner" aria-label="Open vulnerability scanner">↗</button></div>
+              <div class="posture-score"><div class="score-ring"><div><strong id="risk-score">—</strong><small>/ 100</small></div></div><div class="score-copy"><strong>LOW EXPOSURE</strong><span>Illustrative sample score</span><small>Not a real assessment</small></div></div>
+              <div class="severity-list" id="severity-list"></div>
+              <div class="panel-note"><span>ⓘ</span> Demo findings do not describe your system.</div>
+            </article>
+            <article class="panel events-panel">
+              <div class="panel-head"><div><div class="section-kicker">EVENT STREAM <span class="stream-dot"></span></div><h2>Recent Activity</h2></div><button class="text-button" data-go="events">VIEW ALL <span>→</span></button></div>
+              <div class="table-scroll"><table><thead><tr><th>TIME</th><th>SEVERITY</th><th>SOURCE</th><th>EVENT</th></tr></thead><tbody id="recent-events"></tbody></table></div>
+            </article>
+            <article class="panel system-panel">
+              <div class="panel-head"><div><div class="section-kicker">HOST TELEMETRY <span class="live-tag">LIVE</span></div><h2>System Status</h2></div><span class="refresh-glyph" aria-hidden="true">↻</span></div>
+              <div class="system-status-list" id="system-details"><div class="loading-row">Reading local system details…</div></div>
+              <div class="resource-label"><span>DISK CAPACITY</span><strong id="disk-label">—</strong></div><div class="resource-track"><span id="disk-bar"></span></div>
+              <div class="scope-note"><span class="shield-icon">⬡</span><span>Read-only status from this computer. No network probing is active.</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-recon" aria-label="Network Reconnaissance"><div class="module-banner"><span class="module-icon">⌁</span><div><span class="section-kicker">NETWORK RECONNAISSANCE · DEMO INVENTORY</span><h2>Observed Assets</h2><p>Example records only. LEVI has not scanned or contacted these addresses.</p></div><span class="scope-chip">SCOPE: SAMPLE DATA</span></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>ASSET</th><th>ADDRESS</th><th>STATE</th><th>NOTES</th></tr></thead><tbody id="hosts-table"></tbody></table></div></div></section>
+        <section class="view" id="view-scanner" aria-label="Vulnerability Scanner"><div class="module-banner"><span class="module-icon">◈</span><div><span class="section-kicker">VULNERABILITY SCANNER · FINDINGS QUEUE</span><h2>Finding Register</h2><p>Review sample records by severity. No vulnerability scan has been performed.</p></div><span class="scope-chip">SCANNER: NOT CONNECTED</span></div><div class="metric-grid compact-metrics" id="scanner-metrics"></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>REF</th><th>SEVERITY</th><th>FINDING</th><th>ASSET</th><th>STATUS</th></tr></thead><tbody id="findings-table"></tbody></table></div></div></section>
+        <section class="view" id="view-threats" aria-label="Threat Assessment"><div class="module-banner"><span class="module-icon">◇</span><div><span class="section-kicker">THREAT ASSESSMENT · SAMPLE</span><h2>Exposure Review</h2><p>A sample prioritization view for learning how findings can be grouped.</p></div><span class="scope-chip">ASSESSMENT: ILLUSTRATIVE</span></div><div class="threat-cards" id="threat-cards"></div><div class="panel threat-guidance"><div class="section-kicker">ANALYST NOTE</div><h3>Use evidence to guide priority</h3><p>Severity is one input. A real review should also consider asset importance, whether a service is exposed, the quality of available evidence, and whether a fix is available.</p></div></section>
+        <section class="view" id="view-events" aria-label="Live Event Monitoring"><div class="module-banner"><span class="module-icon">≋</span><div><span class="section-kicker">LIVE EVENT MONITORING · REPLAY</span><h2>Event Timeline</h2><p>Sample events are displayed as a static replay; no system events are being collected.</p></div><span class="scope-chip"><i class="stream-dot"></i> REPLAY MODE</span></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>TIME</th><th>SEVERITY</th><th>CATEGORY</th><th>SOURCE</th><th>EVENT</th></tr></thead><tbody id="event-table"></tbody></table></div></div></section>
+        <section class="view" id="view-logs" aria-label="Security Logs"><div class="module-banner"><span class="module-icon">▤</span><div><span class="section-kicker">SECURITY LOGS · SAMPLE</span><h2>Event Log</h2><p>Filter the example event records by text. Entries are not collected from this computer.</p></div><span class="scope-chip">SOURCE: DEMO FEED</span></div><div class="panel log-panel"><label class="search-box"><span>⌕</span><input id="log-search" type="search" placeholder="Filter by event, source, category…" aria-label="Filter sample security logs"></label><div class="table-scroll"><table><thead><tr><th>TIME</th><th>LEVEL</th><th>SOURCE</th><th>CATEGORY</th><th>MESSAGE</th></tr></thead><tbody id="logs-table"></tbody></table></div></div></section>
+        <section class="view" id="view-reports" aria-label="Field Reports"><div class="module-banner"><span class="module-icon">▧</span><div><span class="section-kicker">FIELD REPORTS · EXAMPLES</span><h2>Report Archive</h2><p>Sample report cards show a possible format for analyst summaries.</p></div><span class="scope-chip">3 SAMPLE REPORTS</span></div><div class="report-grid" id="report-grid"></div></section>
+        <footer class="page-footer"><span><b>LEVI</b> · LIVE EVENT &amp; VULNERABILITY INSPECTOR</span><span>LOCAL TRAINING CONSOLE <i>•</i> SAMPLE DATA CLEARLY MARKED</span></footer>
+      </div>
+    </main>
+  </div>
+  <script src="/static/js/app.js" defer></script>
+</body>
+</html>
